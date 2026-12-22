@@ -410,7 +410,8 @@ class Application(tk.Tk):
             "2. Wskaż ścieżkę źródłową i docelową.\n"
             "3. Użyj przycisków akcji do wykonania odpowiednich operacji.\n"
             "4. W przypadku korzystania z funkcji segregowania ROMów lub generowania gamelist.xml, upewnij się, że masz zainstalowany 7-Zip oraz odpowiednie pluginy.\n\n"
-            "Więcej informacji znajdziesz w pliku README.md lub na stronie GitHub."
+            "Więcej informacji znajdziesz w pliku README.md lub na stronie GitHub.\n\n"
+            "<(•)> Zrobione przez huSk"
         )
         messagebox.showinfo("Pomoc", help_text)
 

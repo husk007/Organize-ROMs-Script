@@ -179,3 +179,12 @@ The application is designed to manage ROM files and folders for emulators. It al
 
 This project is licensed under the terms of the MIT license. See the [LICENSE](LICENSE) file for more information.
 ```
+
+---
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="brand/husk/husk-lockup-light.svg">
+  <img src="brand/husk/husk-lockup-dark.svg" alt="huSk" width="120">
+</picture>
+
+Zrobione przez **huSk**
